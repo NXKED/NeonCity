@@ -23,6 +23,7 @@ Sixteen pixel-art rooms, up to twelve residents and a few pets. They work, cook,
 Neon Base is all about the visuals for now. Game mechanics are planned.
 
 I have a version that works with Claude Code to visualize the agents [HERE](https://github.com/NXKED/NeonOffice)
+
 And to visualize the Claude Usage / Limits [HERE](https://github.com/NXKED/NeonLimit)
 
 ## Features
